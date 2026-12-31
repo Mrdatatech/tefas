@@ -1,250 +1,250 @@
 {
-  "date": "2026-12-30",
-  "compared_to": "2026-12-29",
+  "date": "2026-12-31",
+  "compared_to": "2026-12-30",
   "top_aum_increases": [
-    {
-      "code": "GAL",
-      "title": "GARANTİ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
-      "aum_now_M": 77932.6,
-      "change_M": 12394.9,
-      "change_pct": 18.9,
-      "investors_now": 57836,
-      "investors_change": 127
-    },
     {
       "code": "YLB",
       "title": "YAPI KREDİ PORTFÖY PARA PİYASASI FONU",
-      "aum_now_M": 117095.9,
-      "change_M": 1812.7,
-      "change_pct": 1.6,
-      "investors_now": 376946,
-      "investors_change": -62
-    },
-    {
-      "code": "VK6",
-      "title": "V PORTFÖY VAKIFBANK PARA PİYASASI (TL) FONU",
-      "aum_now_M": 75079.1,
-      "change_M": 1274.0,
-      "change_pct": 1.7,
-      "investors_now": 158743,
-      "investors_change": -63
-    },
-    {
-      "code": "GTL",
-      "title": "GARANTİ PORTFÖY BİRİNCİ PARA PİYASASI (TL) FONU",
-      "aum_now_M": 182703.4,
-      "change_M": 1159.9,
-      "change_pct": 0.6,
-      "investors_now": 357213,
-      "investors_change": -57
-    },
-    {
-      "code": "ZBJ",
-      "title": "ZİRAAT PORTFÖY BAŞAK PARA PİYASASI (TL) FONU",
-      "aum_now_M": 51404.4,
-      "change_M": 1044.0,
-      "change_pct": 2.1,
-      "investors_now": 38243,
-      "investors_change": -72
+      "aum_now_M": 120340.0,
+      "change_M": 3244.1,
+      "change_pct": 2.8,
+      "investors_now": 377316,
+      "investors_change": 370
     },
     {
       "code": "YVD",
       "title": "YAPI KREDİ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
-      "aum_now_M": 47065.6,
-      "change_M": 643.6,
-      "change_pct": 1.4,
-      "investors_now": 81855,
-      "investors_change": 7
-    },
-    {
-      "code": "HPV",
-      "title": "ZİRAAT PORTFÖY HALKBANK KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU",
-      "aum_now_M": 11551.2,
-      "change_M": 613.2,
-      "change_pct": 5.6,
-      "investors_now": 336067,
-      "investors_change": -123
-    },
-    {
-      "code": "HSL",
-      "title": "HSBC PORTFÖY PARA PİYASASI (TL) FONU",
-      "aum_now_M": 27062.4,
-      "change_M": 405.0,
+      "aum_now_M": 47755.8,
+      "change_M": 690.2,
       "change_pct": 1.5,
-      "investors_now": 23966,
-      "investors_change": -8
-    },
-    {
-      "code": "TCB",
-      "title": "TACİRLER PORTFÖY PARA PİYASASI FONU",
-      "aum_now_M": 2554.4,
-      "change_M": 350.1,
-      "change_pct": 15.9,
-      "investors_now": 4106,
-      "investors_change": -4
-    },
-    {
-      "code": "PPG",
-      "title": "ALBARAKA PORTFÖY PARA PİYASASI KATILIM FONU",
-      "aum_now_M": 4569.6,
-      "change_M": 344.5,
-      "change_pct": 8.2,
-      "investors_now": 2801,
-      "investors_change": 23
-    }
-  ],
-  "top_aum_decreases": [
-    {
-      "code": "KHP",
-      "title": "KUVEYT TÜRK PORTFÖY PAYLAŞIMLI HESAP PARA PİYASASI KATILIM FONU",
-      "aum_now_M": 15341.2,
-      "change_M": -745.9,
-      "change_pct": -4.6,
-      "investors_now": 906,
-      "investors_change": -25
-    },
-    {
-      "code": "ZPK",
-      "title": "ZİRAAT PORTFÖY KISA VADELİ KİRA SERTİFİKASI KATILIM (TL) FONU",
-      "aum_now_M": 28489.1,
-      "change_M": -741.1,
-      "change_pct": -2.5,
-      "investors_now": 32361,
-      "investors_change": -10
+      "investors_now": 81918,
+      "investors_change": 63
     },
     {
       "code": "TZV",
       "title": "ZİRAAT PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
-      "aum_now_M": 27222.5,
-      "change_M": -686.7,
-      "change_pct": -2.5,
-      "investors_now": 127454,
-      "investors_change": -747
+      "aum_now_M": 27851.8,
+      "change_M": 629.3,
+      "change_pct": 2.3,
+      "investors_now": 126966,
+      "investors_change": -488
     },
     {
-      "code": "AIS",
-      "title": "AK PORTFÖY PARA PİYASASI KATILIM FONU",
-      "aum_now_M": 12548.3,
-      "change_M": -418.0,
-      "change_pct": -3.2,
-      "investors_now": 35386,
-      "investors_change": 93
+      "code": "ZBJ",
+      "title": "ZİRAAT PORTFÖY BAŞAK PARA PİYASASI (TL) FONU",
+      "aum_now_M": 51850.8,
+      "change_M": 446.3,
+      "change_pct": 0.9,
+      "investors_now": 38578,
+      "investors_change": 335
     },
     {
-      "code": "TI1",
-      "title": "İŞ PORTFÖY PARA PİYASASI (TL) FONU",
-      "aum_now_M": 212225.3,
-      "change_M": -283.0,
-      "change_pct": -0.1,
-      "investors_now": 237597,
-      "investors_change": -27
+      "code": "VTL",
+      "title": "V PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU",
+      "aum_now_M": 5907.4,
+      "change_M": 322.6,
+      "change_pct": 5.8,
+      "investors_now": 8501,
+      "investors_change": -19
     },
     {
-      "code": "FIL",
-      "title": "FİBA PORTFÖY PARA PİYASASI (TL) FONU",
-      "aum_now_M": 15063.6,
-      "change_M": -231.6,
-      "change_pct": -1.5,
-      "investors_now": 20404,
-      "investors_change": -13
+      "code": "VKV",
+      "title": "VAKIF KATILIM PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM FONU",
+      "aum_now_M": 3447.5,
+      "change_M": 270.7,
+      "change_pct": 8.5,
+      "investors_now": 1447,
+      "investors_change": 0
     },
     {
-      "code": "IOO",
-      "title": "İŞ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
-      "aum_now_M": 24854.5,
-      "change_M": -219.6,
-      "change_pct": -0.9,
-      "investors_now": 11656,
-      "investors_change": -38
-    },
-    {
-      "code": "FTL",
-      "title": "ONE PORTFÖY PARA PİYASASI KATILIM FONU",
-      "aum_now_M": 103.1,
-      "change_M": -210.2,
-      "change_pct": -67.1,
-      "investors_now": 566,
-      "investors_change": 3
-    },
-    {
-      "code": "KTV",
-      "title": "KUVEYT TÜRK PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU",
-      "aum_now_M": 41327.8,
-      "change_M": -160.0,
-      "change_pct": -0.4,
-      "investors_now": 50750,
-      "investors_change": -110
-    },
-    {
-      "code": "FI5",
-      "title": "QNB PORTFÖY PARA PİYASASI (TL) FONU",
-      "aum_now_M": 112958.5,
-      "change_M": -146.5,
-      "change_pct": -0.1,
-      "investors_now": 51691,
-      "investors_change": 2
-    }
-  ],
-  "top_investor_increases": [
-    {
-      "code": "SGT",
-      "title": "GARANTİ PORTFÖY SİBER GÜVENLİK TEKNOLOJİLERİ DEĞİŞKEN FON",
-      "investors_now": 4766,
-      "change": 172
-    },
-    {
-      "code": "TKM",
-      "title": "TEB PORTFÖY PARA PİYASASI (TL) FONU",
-      "investors_now": 497354,
-      "change": 135
-    },
-    {
-      "code": "GAL",
-      "title": "GARANTİ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
-      "investors_now": 57836,
-      "change": 127
-    },
-    {
-      "code": "KTJ",
-      "title": "KUVEYT TÜRK PORTFÖY TEKNOLOJİ KATILIM FONU",
-      "investors_now": 19928,
-      "change": 114
-    },
-    {
-      "code": "GPN",
-      "title": "GARANTİ PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
-      "investors_now": 13237,
-      "change": 109
-    },
-    {
-      "code": "AIS",
-      "title": "AK PORTFÖY PARA PİYASASI KATILIM FONU",
-      "investors_now": 35386,
-      "change": 93
+      "code": "TZL",
+      "title": "ZİRAAT PORTFÖY PARA PİYASASI (TL) FONU",
+      "aum_now_M": 84498.7,
+      "change_M": 212.4,
+      "change_pct": 0.3,
+      "investors_now": 185505,
+      "investors_change": -174
     },
     {
       "code": "ZPO",
       "title": "ZİRAAT PORTFÖY PARA PİYASASI KATILIM FONU",
-      "investors_now": 8873,
-      "change": 78
+      "aum_now_M": 10728.5,
+      "change_M": 172.6,
+      "change_pct": 1.6,
+      "investors_now": 9121,
+      "investors_change": 248
     },
     {
-      "code": "KLU",
-      "title": "KUVEYT TÜRK PORTFÖY PARA PİYASASI KATILIM (TL) FONU",
-      "investors_now": 113940,
-      "change": 71
+      "code": "AVT",
+      "title": "AK PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU",
+      "aum_now_M": 6077.9,
+      "change_M": 108.3,
+      "change_pct": 1.8,
+      "investors_now": 19493,
+      "investors_change": 48
     },
     {
-      "code": "RBV",
-      "title": "ALBARAKA PORTFÖY KISA VADELİ KİRA SERTİFİKALARI KATILIM (TL) FONU",
-      "investors_now": 21047,
-      "change": 70
+      "code": "EKL",
+      "title": "EMLAK KATILIM PORTFÖY İKİNCİ PARA PİYASASI KATILIM FONU",
+      "aum_now_M": 2056.9,
+      "change_M": 85.1,
+      "change_pct": 4.3,
+      "investors_now": 1283,
+      "investors_change": 2
+    }
+  ],
+  "top_aum_decreases": [
+    {
+      "code": "GAL",
+      "title": "GARANTİ PORTFÖY İKİNCİ PARA PİYASASI (TL) FONU",
+      "aum_now_M": 66389.9,
+      "change_M": -11542.7,
+      "change_pct": -14.8,
+      "investors_now": 57693,
+      "investors_change": -143
     },
     {
-      "code": "KLK",
-      "title": "KUVEYT TÜRK PORTFÖY ELEKTRİFİKASYON KATILIM FONU",
-      "investors_now": 763,
-      "change": 56
+      "code": "GTL",
+      "title": "GARANTİ PORTFÖY BİRİNCİ PARA PİYASASI (TL) FONU",
+      "aum_now_M": 181113.3,
+      "change_M": -1590.1,
+      "change_pct": -0.9,
+      "investors_now": 357528,
+      "investors_change": 315
+    },
+    {
+      "code": "KZL",
+      "title": "KUVEYT TÜRK PORTFÖY ALTIN KATILIM FONU",
+      "aum_now_M": 60430.9,
+      "change_M": -1586.2,
+      "change_pct": -2.6,
+      "investors_now": 56822,
+      "investors_change": -98
+    },
+    {
+      "code": "KHP",
+      "title": "KUVEYT TÜRK PORTFÖY PAYLAŞIMLI HESAP PARA PİYASASI KATILIM FONU",
+      "aum_now_M": 14380.5,
+      "change_M": -960.7,
+      "change_pct": -6.3,
+      "investors_now": 888,
+      "investors_change": -18
+    },
+    {
+      "code": "ZPK",
+      "title": "ZİRAAT PORTFÖY KISA VADELİ KİRA SERTİFİKASI KATILIM (TL) FONU",
+      "aum_now_M": 27551.7,
+      "change_M": -937.3,
+      "change_pct": -3.3,
+      "investors_now": 32324,
+      "investors_change": -37
+    },
+    {
+      "code": "TI1",
+      "title": "İŞ PORTFÖY PARA PİYASASI (TL) FONU",
+      "aum_now_M": 211368.1,
+      "change_M": -857.2,
+      "change_pct": -0.4,
+      "investors_now": 237869,
+      "investors_change": 272
+    },
+    {
+      "code": "GTA",
+      "title": "GARANTİ PORTFÖY ALTIN FONU",
+      "aum_now_M": 19537.2,
+      "change_M": -747.5,
+      "change_pct": -3.7,
+      "investors_now": 68095,
+      "investors_change": -80
+    },
+    {
+      "code": "OJK",
+      "title": "QNB PORTFÖY ALTIN FONU",
+      "aum_now_M": 37818.3,
+      "change_M": -718.9,
+      "change_pct": -1.9,
+      "investors_now": 25115,
+      "investors_change": -36
+    },
+    {
+      "code": "DLY",
+      "title": "DENİZ PORTFÖY PARA PİYASASI (TL) FONU",
+      "aum_now_M": 61294.3,
+      "change_M": -714.8,
+      "change_pct": -1.2,
+      "investors_now": 298229,
+      "investors_change": 88
+    },
+    {
+      "code": "FI5",
+      "title": "QNB PORTFÖY PARA PİYASASI (TL) FONU",
+      "aum_now_M": 112331.1,
+      "change_M": -627.4,
+      "change_pct": -0.6,
+      "investors_now": 51801,
+      "investors_change": 110
+    }
+  ],
+  "top_investor_increases": [
+    {
+      "code": "IJZ",
+      "title": "İŞ PORTFÖY SİBER GÜVENLİK TEKNOLOJİLERİ DEĞİŞKEN FON",
+      "investors_now": 14578,
+      "change": 374
+    },
+    {
+      "code": "YLB",
+      "title": "YAPI KREDİ PORTFÖY PARA PİYASASI FONU",
+      "investors_now": 377316,
+      "change": 370
+    },
+    {
+      "code": "ZBJ",
+      "title": "ZİRAAT PORTFÖY BAŞAK PARA PİYASASI (TL) FONU",
+      "investors_now": 38578,
+      "change": 335
+    },
+    {
+      "code": "GTL",
+      "title": "GARANTİ PORTFÖY BİRİNCİ PARA PİYASASI (TL) FONU",
+      "investors_now": 357528,
+      "change": 315
+    },
+    {
+      "code": "AIS",
+      "title": "AK PORTFÖY PARA PİYASASI KATILIM FONU",
+      "investors_now": 35693,
+      "change": 307
+    },
+    {
+      "code": "BGP",
+      "title": "AK PORTFÖY ÜÇÜNCÜ PARA PİYASASI (TL) FONU",
+      "investors_now": 33745,
+      "change": 277
+    },
+    {
+      "code": "TI1",
+      "title": "İŞ PORTFÖY PARA PİYASASI (TL) FONU",
+      "investors_now": 237869,
+      "change": 272
+    },
+    {
+      "code": "ZPO",
+      "title": "ZİRAAT PORTFÖY PARA PİYASASI KATILIM FONU",
+      "investors_now": 9121,
+      "change": 248
+    },
+    {
+      "code": "VK6",
+      "title": "V PORTFÖY VAKIFBANK PARA PİYASASI (TL) FONU",
+      "investors_now": 158946,
+      "change": 203
+    },
+    {
+      "code": "AFT",
+      "title": "AK PORTFÖY YENİ TEKNOLOJİLER YABANCI HİSSE SENEDİ FONU",
+      "investors_now": 120827,
+      "change": 187
     }
   ]
 }
